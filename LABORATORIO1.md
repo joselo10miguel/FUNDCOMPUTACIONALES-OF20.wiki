@@ -1,6 +1,9 @@
                               #   Tarea 
 
-• ## Nombre:Joselito Miguel Ordoñez Sanmartín • ## Curso: Fundamentos computacionales • ## Paralelo: “A” • ## Tema: Realizar 3 algoritmos
+• ## Nombre:Joselito Miguel Ordoñez Sanmartín
+• ## Curso: Fundamentos computacionales
+• ## Paralelo: “A” 
+• ## Tema: Realizar 3 algoritmos
 1. Realizar 3 algoritmos de la vida cotidiana
 *1. COMO ENCENDER LA TV
 
