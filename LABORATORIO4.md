@@ -80,3 +80,6 @@ simbólica, las expresiones que se proponen.
  =8+2+10
  =10+10
  =20
+
+# 2da PARTE DEL DEBER
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(7).png)
