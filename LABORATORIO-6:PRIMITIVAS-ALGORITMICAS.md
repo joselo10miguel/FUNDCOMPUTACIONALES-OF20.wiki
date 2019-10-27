@@ -6,5 +6,6 @@
 # Ejemplo 3.9 Calculo del volumen de un codo
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(23).png)
 # Ejemplo 3.10 Numero total de conexiones entre los servidores de una red.
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(25).png)
 
  
