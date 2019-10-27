@@ -1,2 +1,4 @@
-# Ejemplo 3.7 Calculo del a´rea de un triangulo
+# Ejemplo 3.7 Calculo del area de un triangulo
 ## Diseñar un algoritmo para calcular el área de un triangulo.
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(17).png)
+# Ejemplo 3.8 Calculo de la longitud  de una circunferencia  de radio r
