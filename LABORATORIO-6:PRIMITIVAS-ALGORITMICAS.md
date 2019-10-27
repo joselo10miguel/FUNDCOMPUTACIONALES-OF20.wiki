@@ -12,5 +12,5 @@
 # Ejemplo 3.12 Calculo de la resistencia total de un circuito en paralelo
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(27).png)
 # Ejemplo 3.13 Área del trapecio circular
-
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(36).png)
  
