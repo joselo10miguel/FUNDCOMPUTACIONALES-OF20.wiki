@@ -4,4 +4,4 @@
 # Ejemplo 3.8 Calculo de la longitud  de una circunferencia  de radio r
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(19).png)
 Ejemplo 3.9 Calculo del volumen de un codo
-
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(23).png)
