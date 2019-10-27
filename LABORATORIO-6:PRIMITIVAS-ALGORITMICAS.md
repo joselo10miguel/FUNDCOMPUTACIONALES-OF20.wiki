@@ -10,6 +10,6 @@
 # Ejemplo 3.11 Calculo del numero de metros  cúbicos contaminados por día
 
 # Ejemplo 3.12 Calculo de la resistencia total de un circuito en paralelo
-
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(27).png)
 
  
