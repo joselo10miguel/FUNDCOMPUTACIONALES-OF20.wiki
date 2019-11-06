@@ -16,9 +16,13 @@
 ## h. Si la frecuencia es superior a 60, despliegue el mensaje “La frecuencia es demasiado alta”.
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(55).png)
 ## i. Si la diferencia entre temp1ytemp2 excede 2.4, calcule error como (temp1−temp2)∗0.01.
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(109).png)
 ## j. Si la diferencia entre teorico y experimental excede en 5, calcule error como (teorico−experimental)∗100/teorico. 
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(111).png)
 ## k. Six es mayor que y y z es menor que 20, lea un valor para p. 
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(113).png)
 ## l. Si la distancia es mayor que 20 y es menor que 35, lea un valor para tiempo.
+
 
 ## 2. Haga un algoritmo que dada una fecha entre 01/01/1990 al 31/12/2010, determine si es correcta o incorrecta. Tenga en cuenta los anios bisiestos. 
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(62).png)
