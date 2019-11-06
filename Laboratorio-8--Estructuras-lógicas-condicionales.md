@@ -3,12 +3,16 @@
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(46).png)
 ## b. Si la temperatura esta´ por encima de 100 grados, despliegue el mensaje “arriba del punto de ebullici´on del agua”; de lo contrario despliegue el mensaje “abajo del punto de ebullici´on del agua”. 
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(51).png)
-## c. Si el n´umero es positivo, sume al n´umero sumpos, sino sume el n´umero a sumneg. 
+## c. Si el n´umero es positivo, sume al n´umero sumpos, sino sume el n´umero a sumneg.
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(103).png) 
 ## d. Si la pendiente es menor que 0.5, ﬁje la variable flag en 0; de lo contrario ﬁjar flag en 1. 
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(100).png)
 ## e. Si la edad es mayor que 18, muestre el mensaje “La persona es mayor de edad”; en caso contrario, muestre “La persona es menor de edad”. 
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(53).png)
-## f. Si el ingreso es ‘F’, muestre el mensaje “Es una mujer”; en caso contrario, “Es un hombre”. 
+## f. Si el ingreso es ‘F’, muestre el mensaje “Es una mujer”; en caso contrario, “Es un hombre”.
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(105).png) 
 ## g. Si la diferencia entre voltios1yvoltios2 es menor que 0.001, ﬁje la variable aprox en 0, de lo contrario calcule aprox como la cantidad (voltios1− voltios2)/2.0. 
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(107).png)
 ## h. Si la frecuencia es superior a 60, despliegue el mensaje “La frecuencia es demasiado alta”.
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(55).png)
 ## i. Si la diferencia entre temp1ytemp2 excede 2.4, calcule error como (temp1−temp2)∗0.01.
