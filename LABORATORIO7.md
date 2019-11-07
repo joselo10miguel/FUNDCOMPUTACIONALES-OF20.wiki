@@ -13,6 +13,5 @@
 ## 3.13)
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(122).png)
 ## 3.14)
-
-
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(124).png)
 ## 3.15)
