@@ -39,6 +39,8 @@
 ## 7. Escriba un algoritmo que le pida al usuario que introduzca dos nu´meros. Si el primer n´umero introducido es mayor que el segundo, el programa deber´a imprimir el mensaje “El primer n´umero es mayor”; de lo contrario deber´a imprimir el mensaje “El primer nu´mero es menor”. Pruebe su algoritmo introduciendo los n´umeros 5 y 8 y luego usando los nu´meros 11 y 2. ¿Qu´e piensa que desplegara´ su algoritmo si los dos nu´meros introducidos son iguales? Pruebe este caso.
 
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(77).png)
+## 14.
+
 ## 18.Haga un programa que reciba como entrada tres nu´meros y diga si hay alguno que sea m´ultiplo de los otros dos; en caso aﬁrmativo debe decir cu´al es.  
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(80).png)
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(81).png)
