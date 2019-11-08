@@ -38,6 +38,9 @@
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(74).png)
 ## 7. Escriba un algoritmo que le pida al usuario que introduzca dos nu´meros. Si el primer n´umero introducido es mayor que el segundo, el programa deber´a imprimir el mensaje “El primer n´umero es mayor”; de lo contrario deber´a imprimir el mensaje “El primer nu´mero es menor”. Pruebe su algoritmo introduciendo los n´umeros 5 y 8 y luego usando los nu´meros 11 y 2. ¿Qu´e piensa que desplegara´ su algoritmo si los dos nu´meros introducidos son iguales? Pruebe este caso.
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(77).png)
+## 8. La tolerancia de componentes cr´ıticos en un sistema se determina por la aplicaci´on de acuerdo con la siguiente tabla:
+
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(134).png)
 ## 10. Escriba un programa que lea tres enteros y emita un mensaje que indique si est´an o no en orden num´erico. 
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(131).png)
 ## 11. Escriba una sentencia Si-Sino que clasiﬁque un entero en una de las siguientes categor´ıas y escriba un mensaje adecuado:
@@ -48,6 +51,7 @@
 * c) si es 0 o 1, muestre “cero” o “unidad”, segu´n corresponda.
 
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(127).png)
+## 17.El costo de inscripci´on en un concurso de Algoritmia es de 100 000 pesos por inscripci´on de la universidad m´as 5 000 pesos por cada alumno participante. Si la universidad se inscribe con al menos 250 participantes, no se cobran los 100 000 pesos de inscripcio´n del colegio. Haga un algoritmo que reciba como entrada el nu´mero de estudiantes que un colegio va a inscribir en un evento de olimpiadas y que calcule el monto del pago por la inscripci´on. 
 
 ## 18.Haga un programa que reciba como entrada tres nu´meros y diga si hay alguno que sea m´ultiplo de los otros dos; en caso aﬁrmativo debe decir cu´al es.  
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(80).png)
