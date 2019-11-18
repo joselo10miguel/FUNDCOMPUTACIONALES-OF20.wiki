@@ -15,5 +15,7 @@
 ### Paquete C. Si recibe menos de $20,000 pero más (o igual) de $10,000, se comprará dos pares de zapatos, tres camisas y tres pantalones.
 
 ### Paquete D. Si recibe menos de $10,000, se tendrá que conformar con un par de zapatos, dos camisas y dos pantalones.
-
- 
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(160).png)
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(161).png)
+ PSEINT
+![](https://github.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/blob/master/Captura%20de%20pantalla%20(158).png)
