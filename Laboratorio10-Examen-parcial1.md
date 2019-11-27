@@ -14,7 +14,7 @@
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(155).png)
 ## 24. Analice,desarrolle la miniespecificacion y realice una prueba de escritorio para el siguiente ejercicio
 ### El director de una escuela esta organizando un viaje de estudios, y requieree dererminar cuanto debe cobrar a cada alumno y cuanto debe pagar a la compania de viajes por el servicio. La forma de cobrar es la siguiente: si son 100 alumnos o ma s el costo por cada alumno es de $65,de 50 a 99 alumnos , el costo  esde $70, de 30 a 49 de $95, y si son  enos de 30, el costo de la renta del autobus es de $4000 , sin importar el numero de alumnos.
- ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(143).png)
+![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(147)_LI.jpg)
 ![](https://raw.githubusercontent.com/joselo10miguel/FUNDCOMPUTACIONALES-OF20/master/Captura%20de%20pantalla%20(144).png)
 ## 25.Analice, desarrolle la miniespecificacion y realice un aprueba de escritorio pra el siguiente ejercicio
 ###Dado un numero que se integra por teclado se debe verificar si el numero es par o impar, positivo,negativo
